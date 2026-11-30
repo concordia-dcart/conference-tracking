@@ -1,6 +1,6 @@
 # Conference tracking
 
-Last checked: 2026-11-23 (core + watchlist; TENOR closed, CTM Research Networking Day closed, xCoAx 2027 dates found)
+Last checked: 2026-11-30 (core + watchlist; DIS 2027 Interactivity & Arts found)
 
 Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 closed
 
@@ -18,6 +18,7 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 | 2027-01-31 | xCoAx 2027 | Papers (Microsoft CMT) | 🟢 | AoE; notification Mar 29; author registration Apr 26; final versions Apr 30 | [page](https://xcoax.org) |
 | 2027-02-01 | ICLC 2027 | Satellite events (declarations of interest) | 🟡 | Registration deadline Feb 14; Feb 1 not on official page as of 2026-11-19 – verify | [page](https://iclc.toplap.org/2027/) |
 | 2027-02-01 | Computer Music Journal | Special issue “Is there an Aesthetic of AI Music?”: optional abstract (full article Aug 1, 2027) | 🟢 | Source is a mailing-list repost; verify on MIT Press | [page](https://groups.google.com/g/musicalmetacreation/c/GQFVNhzH9HI) |
+| 2027-02-19 | DIS 2027 | Interactivity & Arts: submissions (Stockholm, Jun 28–Jul 2, 2027) | 🟢 | AoE; notification Mar 19; camera-ready Apr 16; in-person only | [page](https://dis.acm.org/2027/interactivity-arts/) |
 | 2027-02-21 | AIMC 2027 *(organizer)* | Milestone: paper abstract deadline | milestone | Call opened Nov 9, 2026; Gabriel is Scientific Program Chair | [page](https://2027.aimusiccreativity.org) |
 | 2027-02-28 | AIMC 2027 *(organizer)* | Milestone: full submission deadline | milestone | Notifications May 3; camera-ready Jun 7 | [page](https://2027.aimusiccreativity.org) |
 | 2027-03-09 | ISMIR 2027 | Paper abstract (tentative; CFP not yet published) | 🟡 | Per ismir2027.ismir.net; “subject to confirmation”; conference Sep 6–10 (was stored as Sep 12–16) | [page](https://ismir2027.ismir.net/) |
@@ -46,6 +47,7 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 | **MUTEK Montréal 2027** | Edition 28, Aug 24–29, 2027 | 🟢 | Call for projects: Jan 24, 2027 (11:59 p.m. Montréal; Canada-resident eligibility) | Not specified | [montreal.mutek.org](https://montreal.mutek.org/en/news/call-for-projects-2027) | 2026-11-18 |
 | **DAFx 2027** *(watchlist)* | Cremona, Aug 24–27, 2027 | ⚪ | No deadline published | — | [dafx27.deib.polimi.it](https://dafx27.deib.polimi.it/) | 2026-11-09 |
 | **xCoAx 2027** *(watchlist)* | Évora, Jul 7–9, 2027 | 🟢 | Papers: Jan 31, 2027 (AoE) | Mar 29, 2027 | [xcoax.org](https://xcoax.org) | 2026-11-23 |
+| **DIS 2027** *(watchlist)* | Stockholm, Jun 28–Jul 2, 2027 | 🟢 | Interactivity & Arts: Feb 19, 2027 (AoE); other tracks not yet listed | Mar 19, 2027 (camera-ready Apr 16) | [dis.acm.org](https://dis.acm.org/2027/interactivity-arts/) | 2026-11-30 |
 | **Organised Sound** *(watchlist)* | Journal | 🟢 | 32/3: Jan 15, 2027; 33/1: May 15, 2027 | — | [cambridge.org](https://www.cambridge.org/core/journals/organised-sound) | 2026-11-09 |
 | **Computer Music Journal** *(watchlist)* | Journal | 🟢 | AI-music special issue: abstract Feb 1, full Aug 1, 2027 | — | [direct.mit.edu/comj](https://direct.mit.edu/comj) | 2026-11-09 |
 
@@ -67,3 +69,5 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 - **CTM 2027 (2026-11-23):** Research Networking Day now listed as closed (no deadline); removed from upcoming. Only Volunteers (Dec 6) remains open.
 - **ICLC 2027 (2026-11-23):** notification date (Nov 21) has passed; page unchanged and does not mention satellite events. Feb 1 satellite deadline still unverified.
 - **Watchlist (2026-11-09):** Audio Mostly, ICAD, CMMR, Prix Ars (expect early-Mar 2027, unannounced), transmediale, Sónar+D, SIGGRAPH Art Papers, C&C, TEI, Leonardo Music Journal, TISMIR: no verified 2027 call found. MEC 2027 conference page says CFP “will be announced”.
+- **DIS 2027 (2026-11-30):** only the Interactivity & Arts page lists dates; main DIS page and other tracks (papers, pictorials, workshops) show none yet.
+- **NIME 2027 (2026-11-30):** juried-track full calls still unpublished (“later in November 2026”); Apr 4 deadline unchanged.
