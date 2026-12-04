@@ -1,6 +1,6 @@
 # Conference tracking
 
-Last checked: 2026-11-30 (core + watchlist; DIS 2027 Interactivity & Arts found)
+Last checked: 2026-12-04 (core only; watchlist runs Mondays; ICCC 2027 call found)
 
 Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 closed
 
@@ -21,6 +21,8 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 | 2027-02-19 | DIS 2027 | Interactivity & Arts: submissions (Stockholm, Jun 28–Jul 2, 2027) | 🟢 | AoE; notification Mar 19; camera-ready Apr 16; in-person only | [page](https://dis.acm.org/2027/interactivity-arts/) |
 | 2027-02-21 | AIMC 2027 *(organizer)* | Milestone: paper abstract deadline | milestone | Call opened Nov 9, 2026; Gabriel is Scientific Program Chair | [page](https://2027.aimusiccreativity.org) |
 | 2027-02-28 | AIMC 2027 *(organizer)* | Milestone: full submission deadline | milestone | Notifications May 3; camera-ready Jun 7 | [page](https://2027.aimusiccreativity.org) |
+| 2027-02-22 | ICCC 2027 | Abstract registration (San José, CA, Jun 21–25, 2027) | 🟢 | Notification date not listed | [page](https://easychair.org/cfp/iccc27) |
+| 2027-03-01 | ICCC 2027 | Full submission | 🟢 | Notification date not listed | [page](https://easychair.org/cfp/iccc27) |
 | 2027-03-09 | ISMIR 2027 | Paper abstract (tentative; CFP not yet published) | 🟡 | Per ismir2027.ismir.net; “subject to confirmation”; conference Sep 6–10 (was stored as Sep 12–16) | [page](https://ismir2027.ismir.net/) |
 | 2027-03-16 | ISMIR 2027 | Full paper (tentative) | 🟡 | Notification Jun 2; camera-ready Jun 23 | [page](https://ismir2027.ismir.net/) |
 | 2027-04-04 | NIME 2027 | Juried tracks: alt.nime, Artifacts & Ideas, Workshops, Doctoral Consortium (workshop/DC full calls due late Nov 2026; system opens Mar 2027) | 🟡 | Decisions Apr 30; final materials May 9 | [page](https://nime2027.org/call/) |
@@ -41,7 +43,7 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 | **SMC 2027** | — | ⚪ | No call found | — | — | 2026-11-18 |
 | **ICLC 2027** | Antwerp, Mar 9–13, 2027 | 🔴 papers · 🟢 satellite | Papers, performances, workshops, installations: Sep 1, 2026 (closed). Satellite events: Feb 1, 2027 | by Nov 21, 2026 (papers; date passed, no result seen on page) | [iclc.toplap.org](https://iclc.toplap.org/2027/) | 2026-11-23 |
 | **EvoMUSART 2027** | Mainz, Mar 31–Apr 2, 2027 | 🔴 | Paper: Nov 16, 2026 (extended from Nov 1; closed) | Jan 10, 2027 (camera-ready Jan 24; late-breaking abstracts Mar 21) | [evostar.org](https://www.evostar.org/2027/evomusart/) | 2026-11-18 |
-| **ICCC 2027** | Host bidding phase | ⚪ | No CFP | — | [computationalcreativity.net](https://computationalcreativity.net) | 2026-10-05 |
+| **ICCC 2027** | San José, CA, Jun 21–25, 2027 | 🟢 | Abstract Feb 22, full submission Mar 1, 2027 | Not listed | [easychair.org](https://easychair.org/cfp/iccc27) | 2026-12-04 |
 | **ISEA 2027** | — | ⚪ | No call found (ISEA 2026 Dubai over) | — | — | 2026-10-05 |
 | **NeurIPS 2026 Creative AI** | Sydney | 🔴 | Aug 10, 2026 (extended, closed) | Sep 18; camera-ready Oct 23, 2026 | [neurips.cc](https://neurips.cc/Conferences/2026/CallForCreativeAI) | 2026-10-05 |
 | **MUTEK Montréal 2027** | Edition 28, Aug 24–29, 2027 | 🟢 | Call for projects: Jan 24, 2027 (11:59 p.m. Montréal; Canada-resident eligibility) | Not specified | [montreal.mutek.org](https://montreal.mutek.org/en/news/call-for-projects-2027) | 2026-11-18 |
@@ -71,3 +73,4 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 - **Watchlist (2026-11-09):** Audio Mostly, ICAD, CMMR, Prix Ars (expect early-Mar 2027, unannounced), transmediale, Sónar+D, SIGGRAPH Art Papers, C&C, TEI, Leonardo Music Journal, TISMIR: no verified 2027 call found. MEC 2027 conference page says CFP “will be announced”.
 - **DIS 2027 (2026-11-30):** only the Interactivity & Arts page lists dates; main DIS page and other tracks (papers, pictorials, workshops) show none yet.
 - **NIME 2027 (2026-11-30):** juried-track full calls still unpublished (“later in November 2026”); Apr 4 deadline unchanged.
+- **ICCC 2027 (2026-12-04):** call found on EasyChair CFP page only; not yet confirmed on computationalcreativity.net; no notification date.
