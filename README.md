@@ -1,6 +1,6 @@
 # Conference tracking
 
-Last checked: 2026-12-04 (core only; watchlist runs Mondays; ICCC 2027 call found)
+Last checked: 2026-12-07 (core + Monday watchlist; no new calls; passed rows removed)
 
 Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 closed
 
@@ -8,8 +8,6 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 
 | Date | Conference | What | Status | Notes | Link |
 |---|---|---|---|---|---|
-| 2026-12-04 | NIME 2027 | Submission system opens (peer-reviewed tracks); juried-track calls (music, art/installation) publish later in Nov | 🟡 | Workshops call later in Nov 2026 | [page](https://nime2027.org/call/key-dates) |
-| 2026-12-06 | CTM 2027 | Volunteers call | 🟢 | | [page](https://www.ctm-festival.de/festival-2027/open-calls) |
 | 2026-12-18 | MEC 2027 | Proposals (call for proposals; organizers say no extension) | 🟢 | Notification Feb 8, 2027; author registration Apr 5; abstract changes May 3 | [page](https://music-encoding.org/conference/2027/call/) |
 | 2027-01-15 | Organised Sound | Issue 32/3 “Art and Craft in Electroacoustic Music” submissions | 🟢 | Via mailing-list/Cambridge announcement; verify | [page](https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs) |
 | 2027-01-24 | NIME 2027 | Peer-reviewed tracks: titles, abstracts, authors | 🟢 | 23:59 AoE; decisions Mar 19; camera-ready Apr 30 | [page](https://nime2027.org/call/key-dates) |
@@ -73,4 +71,6 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 - **Watchlist (2026-11-09):** Audio Mostly, ICAD, CMMR, Prix Ars (expect early-Mar 2027, unannounced), transmediale, Sónar+D, SIGGRAPH Art Papers, C&C, TEI, Leonardo Music Journal, TISMIR: no verified 2027 call found. MEC 2027 conference page says CFP “will be announced”.
 - **DIS 2027 (2026-11-30):** only the Interactivity & Arts page lists dates; main DIS page and other tracks (papers, pictorials, workshops) show none yet.
 - **NIME 2027 (2026-11-30):** juried-track full calls still unpublished (“later in November 2026”); Apr 4 deadline unchanged.
+- **CTM 2027 (2026-12-07):** Volunteers deadline (Dec 6) passed; official open-calls page returned 404 to fetch, so status unverified. Other CTM calls closed.
+- **ICLC 2027 (2026-12-07):** official page unchanged; Feb 1 satellite deadline still absent (Feb 14 registration only).
 - **ICCC 2027 (2026-12-04):** call found on EasyChair CFP page only; not yet confirmed on computationalcreativity.net; no notification date.
