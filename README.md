@@ -1,6 +1,6 @@
 # Conference tracking
 
-Last checked: 2026-12-07 (core + Monday watchlist; no new calls; passed rows removed)
+Last checked: 2026-12-09 (core only; NIME submission-system dates updated; no new calls)
 
 Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 closed
 
@@ -23,7 +23,7 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 | 2027-03-01 | ICCC 2027 | Full submission | 🟢 | Notification date not listed | [page](https://easychair.org/cfp/iccc27) |
 | 2027-03-09 | ISMIR 2027 | Paper abstract (tentative; CFP not yet published) | 🟡 | Per ismir2027.ismir.net; “subject to confirmation”; conference Sep 6–10 (was stored as Sep 12–16) | [page](https://ismir2027.ismir.net/) |
 | 2027-03-16 | ISMIR 2027 | Full paper (tentative) | 🟡 | Notification Jun 2; camera-ready Jun 23 | [page](https://ismir2027.ismir.net/) |
-| 2027-04-04 | NIME 2027 | Juried tracks: alt.nime, Artifacts & Ideas, Workshops, Doctoral Consortium (workshop/DC full calls due late Nov 2026; system opens Mar 2027) | 🟡 | Decisions Apr 30; final materials May 9 | [page](https://nime2027.org/call/) |
+| 2027-04-04 | NIME 2027 | Juried tracks: alt.nime, Artifacts & Ideas, Workshops, Doctoral Consortium (juried calls now due “later in Dec 2026”; system opens Mar 2027) | 🟡 | Decisions Apr 30; final materials May 9 | [page](https://nime2027.org/call/) |
 | 2027-05-03 | AIMC 2027 *(organizer)* | Milestone: notifications of acceptance | milestone | | [page](https://2027.aimusiccreativity.org) |
 
 ## All conferences
@@ -32,7 +32,7 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 |---|---|---|---|---|---|---|
 | **TENOR 2027** | Ghent, Apr 21–23, 2027 | 🔴 | Nov 21, 2026 (closed; papers, workshops, theoretical-artistic presentations) | Jan 21, 2027 (camera-ready Feb 22; registration closes Apr 4) | [orpheusinstituut.be](https://orpheusinstituut.be/en/news/tenor2027) | 2026-11-23 |
 | **MEC 2027** | Rome, Jun 7–10, 2027 | 🟢 | Proposals: Dec 18, 2026 (AoE, no extension) | Feb 8, 2027 (author registration Apr 5; abstract changes May 3) | [music-encoding.org](https://music-encoding.org/conference/2027/call/) | 2026-11-18 |
-| **NIME 2027** | Paris, Jun 21–25, 2027 | 🟢 | Peer-reviewed: abstracts Jan 24, full Jan 31, 2027 (system opens Dec 4). Music/Performance and Art/Installations: peer-reviewed, Jan 31, 2027. Juried (alt.nime, Artifacts & Ideas, Workshops, Doctoral Consortium): Apr 4, 2027; full workshop/DC calls later in Nov | Mar 19, 2027 (peer-reviewed); Apr 30 (juried) | [nime2027.org](https://nime2027.org/call/key-dates) | 2026-11-19 |
+| **NIME 2027** | Paris, Jun 21–25, 2027 | 🟢 | Peer-reviewed: abstracts Jan 24, full Jan 31, 2027 (system opens Dec 21). Music/Performance and Art/Installations: peer-reviewed, Jan 31, 2027. Juried (alt.nime, Artifacts & Ideas, Workshops, Doctoral Consortium): Apr 4, 2027; juried calls later in Dec 2026 | Mar 19, 2027 (peer-reviewed); Apr 30 (juried) | [nime2027.org](https://nime2027.org/call/key-dates) | 2026-12-09 |
 | **WAC 2027** | Brazil (unconfirmed) | ⚪ | No call found | — | none official | 2026-11-18 |
 | **AIMC 2027** *(organizer)* | Montréal, Aug 18–20, 2027 | 🟢 | Call opened Nov 9, 2026; abstracts Feb 21, full submissions Feb 28, 2027; camera-ready Jun 7 | May 3, 2027 | [aimusiccreativity.org](https://2027.aimusiccreativity.org) | 2026-11-18 |
 | **Expanded (Ars Electronica)** | Linz, Sep 9–11, 2026 | 🔴 | Paper deadline was May 1, 2026; 2027 call not found | — | — | 2026-10-05 |
@@ -74,3 +74,5 @@ Status key: 🟢 open · 🟡 expected / unverified · ⚪ no call yet · 🔴 c
 - **CTM 2027 (2026-12-07):** Volunteers deadline (Dec 6) passed; official open-calls page returned 404 to fetch, so status unverified. Other CTM calls closed.
 - **ICLC 2027 (2026-12-07):** official page unchanged; Feb 1 satellite deadline still absent (Feb 14 registration only).
 - **ICCC 2027 (2026-12-04):** call found on EasyChair CFP page only; not yet confirmed on computationalcreativity.net; no notification date.
+- **NIME 2027 (2026-12-09):** key-dates page now says peer-reviewed submission system opens Dec 21 (previously stored Dec 4) and juried-track calls are published “later in Dec 2026” (previously Nov). Deadlines unchanged.
+- **ICLC 2027 (2026-12-09):** official page lists no satellite deadline and points to a separate Call page; Feb 1 still unverified.
